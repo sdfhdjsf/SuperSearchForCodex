@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.class
@@ -37,5 +37,5 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Large output files (skip individual md files if too large)
+# Large output files
 output/*.md
